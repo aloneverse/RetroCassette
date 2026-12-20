@@ -17,6 +17,7 @@ jobs:
       - run: bash setup.sh
       - run: bash patch.sh
       - run: bash patch2.sh
+      - run: bash patch3.sh
       - run: |
           sed -i "s/applicationId 'com.retro.musicwidget'/applicationId 'com.retro.musicwidget2'/" app/build.gradle
       - run: gradle assembleDebug --no-daemon
@@ -24,3 +25,4 @@ jobs:
         with:
           name: RetroMusicWidget
           path: app/build/outputs/apk/debug/app-debug.apk
+          
